@@ -1,11 +1,11 @@
 # Broken Links Report
 
 - **Site:** https://www.kolmekampusta.fi/fi
-- **Crawled:** 2026-11-09T15:11:25
-- **Pages crawled:** 1012
-- **External targets checked:** 371
-- **Total broken:** 84 (78 internal, 6 external)
-- **❓ External links could not be verified:** 3 (likely bot-detection / WAF — manual verification recommended)
+- **Crawled:** 2026-11-16T14:48:25
+- **Pages crawled:** 1048
+- **External targets checked:** 381
+- **Total broken:** 86 (79 internal, 7 external)
+- **❓ External links could not be verified:** 4 (likely bot-detection / WAF — manual verification recommended)
 - **🛡️ Trusted-domain links treated as OK:** 1 (bot-blocked from CI, but on domains you marked trusted)
 - **⚠️ Pages without URL alias:** 1 (Drupal /node/N served directly, no Pathauto alias)
 
@@ -49,6 +49,11 @@
 - **Linked from 1 page(s):**
   - `https://www.kolmekampusta.fi/en/system/404` — "Finnish"
 
+### `https://www.kolmekampusta.fi/fi/tapahtumat/aquafiilis-viikonloppu-2-vrk-pajulahdessa`
+- **Reason:** HTTP 403
+- **Linked from 1 page(s):**
+  - `https://www.kolmekampusta.fi/fi/vapaa-aika/lomat-ja-kurssit/aikuiset-60-fiiliskurssit` — "AquaFiilis-viikonloppu 4.-6.12. Pajulahti" *[updated 2026-10-11]*
+
 ### `https://www.kolmekampusta.fi/fi/tapahtumat/fannin-isanpaivalounas-pajulahdessa`
 - **Reason:** HTTP 403
 - **Linked from 1 page(s):**
@@ -57,7 +62,7 @@
 ### `https://www.kolmekampusta.fi/fi/tapahtumat/fannin-lahiruoka-ja-pientuottajalounas`
 - **Reason:** HTTP 403
 - **Linked from 1 page(s):**
-  - `https://www.kolmekampusta.fi/fi/syksyn-tarjonta-kolmella-kampuksella` — "Tutustu menuun." *[updated 2026-10-20]*
+  - `https://www.kolmekampusta.fi/fi/syksyn-tarjonta-kolmella-kampuksella` — "Tutustu menuun." *[updated 2026-11-11]*
 
 ### `https://www.kolmekampusta.fi/fi/tapahtumat/jani-sievisen-uintileiri-aikuisille-taynna`
 - **Reason:** HTTP 403
@@ -418,6 +423,11 @@
   - `https://www.kolmekampusta.fi/fi/meista/tilat/hotelli-rantapaju` — "Varaa majoitus" *[updated 2026-07-28]*
   - `https://www.kolmekampusta.fi/en/hotel-rantapaju` — "Book accommodation" *[updated 2025-10-08]*
 
+### `https://kolmekampusta-test.druid.fi/fi/vapaa-aika/kanta-asiakkuus`
+- **Reason:** HTTP 401
+- **Linked from 1 page(s):**
+  - `https://www.kolmekampusta.fi/fi/tapahtumat/naisten-hyvinvointi-ja-sporttiviikonloppu-mirka-pajulahdessa` — "tästä!" *[updated 2026-11-15, ⏰ expires Sunday, 09-May-27 23:00:00 EEST]*
+
 ### `https://pajulahti.com/tuote/hierontalahjakortti/`
 - **Reason:** connection failed
 - **Linked from 1 page(s):**
@@ -426,7 +436,7 @@
 ### `https://store.kisakallio.willba.app/`
 - **Reason:** SSL error
 - **Linked from 1 page(s):**
-  - `https://www.kolmekampusta.fi/fi/vapaa-aika/liikunnalliset-vapaa-ajan-kurssit` — "Varaa majoitus" *[updated 2026-09-29]*
+  - `https://www.kolmekampusta.fi/fi/vapaa-aika/liikunnalliset-vapaa-ajan-kurssit` — "Varaa majoitus" *[updated 2026-11-11]*
 
 ### `https://store.kisakallio.willba.app/rooms/apartment-hotel-katajarinne-102?ageCategoryCounts=%7B%22guests-1%22%3A1%7D`
 - **Reason:** SSL error
@@ -440,7 +450,7 @@
 
 ## ❓ External links — could not be verified
 
-These 3 external link(s) returned a response that could not be confidently classified as broken or working. Common causes:
+These 4 external link(s) returned a response that could not be confidently classified as broken or working. Common causes:
 
 - **HTTP 403/415/429** — site's WAF or bot-detection flagged the request (Cloudflare often blocks datacenter IPs even with browser User-Agents)
 - **HTTP 5xx** — temporary server issue, may resolve on next scan
@@ -463,6 +473,11 @@ These 3 external link(s) returned a response that could not be confidently class
 - **Reason:** HTTP 403
 - **Linked from 1 page(s):**
   - `https://www.kolmekampusta.fi/fi/uutiset/2026-11/urheiluseura-2030-hanke-vahvistaa-seurojen-roolia-lasten-liikkumisen-edistajina` — "Opetus- ja kulttuuriministeriön tiedote" *[updated 2026-11-08]*
+
+### `https://www.addtoany.com/add_to/linkedin?linkname=Koulutus%3A+Teko%C3%A4lyn+hy%C3%B6dynt%C3%A4minen+ty%C3%B6prosessissa&linkurl=https%3A%2F%2Fkauppa.kolmekampusta.fi%2Ftuote%2Fkoulutus-tekoalyn-hyodyntaminen-tyoprosessissa%2F`
+- **Reason:** HTTP 403
+- **Linked from 1 page(s):**
+  - `https://www.kolmekampusta.fi/tekoaly1` *[updated 2026-10-24]*
 
 ## ⚠️ Pages without URL alias
 
