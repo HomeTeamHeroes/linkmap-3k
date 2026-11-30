@@ -1,12 +1,12 @@
 # Broken Links Report
 
 - **Site:** https://www.kolmekampusta.fi/fi
-- **Crawled:** 2026-11-23T17:23:04
-- **Pages crawled:** 1058
-- **External targets checked:** 394
-- **Total broken:** 84 (76 internal, 8 external)
+- **Crawled:** 2026-11-30T18:18:15
+- **Pages crawled:** 1054
+- **External targets checked:** 404
+- **Total broken:** 83 (75 internal, 8 external)
 - **❓ External links could not be verified:** 4 (likely bot-detection / WAF — manual verification recommended)
-- **🛡️ Trusted-domain links treated as OK:** 3 (bot-blocked from CI, but on domains you marked trusted)
+- **🛡️ Trusted-domain links treated as OK:** 2 (bot-blocked from CI, but on domains you marked trusted)
 - **⚠️ Pages without URL alias:** 1 (Drupal /node/N served directly, no Pathauto alias)
 
 ## Internal broken pages
@@ -14,8 +14,8 @@
 ### `https://www.kolmekampusta.fi/fi/koulutus/avoin-yliopisto/psyykkiset-taidot1`
 - **Reason:** HTTP 403
 - **Linked from 2 page(s):**
-  - `https://www.kolmekampusta.fi/fi/koulutus` — "Psyykkiset taidot 1, 5op" *[updated 2026-11-08]*
-  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-valmennuksen-osaamisala` — "https://www.kolmekampusta.fi/fi/koulutus/avoin-yliopisto/psyykkiset-taidot1" *[updated 2026-11-06]*
+  - `https://www.kolmekampusta.fi/fi/koulutus` — "Psyykkiset taidot 1, 5op" *[updated 2026-11-28]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-valmennuksen-osaamisala` — "https://www.kolmekampusta.fi/fi/koulutus/avoin-yliopisto/psyykkiset-taidot1" *[updated 2026-11-24]*
 
 ### `https://www.kolmekampusta.fi/fi/tapahtumat/isanpaivan-aijabrunssi-rantamakasiinilla`
 - **Reason:** HTTP 403
@@ -31,12 +31,12 @@
 ### `https://www.kolmekampusta.fi/fi/koulutus/liiketta-ja-oivallusta-lasten-motoristen-taitojen-havainnointi-ja-tukeminen-arjessa`
 - **Reason:** HTTP 403
 - **Linked from 1 page(s):**
-  - `https://www.kolmekampusta.fi/fi/koulutus` — "Liikettä ja Oivallusta – Lasten motoristen taitojen havainnointi ja tukeminen arjessa" *[updated 2026-11-08]*
+  - `https://www.kolmekampusta.fi/fi/koulutus` — "Liikettä ja Oivallusta – Lasten motoristen taitojen havainnointi ja tukeminen arjessa" *[updated 2026-11-28]*
 
 ### `https://www.kolmekampusta.fi/fi/koulutus/yksilollinen-hyvinvoinnin-edistaminen-30-osp`
 - **Reason:** HTTP 403
 - **Linked from 1 page(s):**
-  - `https://www.kolmekampusta.fi/fi/koulutus` — "Yksilöllinen hyvinvoinnin edistäminen, 30 osp" *[updated 2026-11-08]*
+  - `https://www.kolmekampusta.fi/fi/koulutus` — "Yksilöllinen hyvinvoinnin edistäminen, 30 osp" *[updated 2026-11-28]*
 
 ### `https://www.kolmekampusta.fi/fi/tapahtumat/aquafiilis-pajulahdessa-taynna`
 - **Reason:** HTTP 403
@@ -57,11 +57,6 @@
 - **Reason:** HTTP 403
 - **Linked from 1 page(s):**
   - `https://www.kolmekampusta.fi/fi/syksyn-tarjonta-kolmella-kampuksella` — "Tutustu menuun." *[updated 2026-11-11]*
-
-### `https://www.kolmekampusta.fi/fi/tapahtumat/kaapo-kososen-temppuleiri`
-- **Reason:** HTTP 403
-- **Linked from 1 page(s):**
-  - `https://www.kolmekampusta.fi/fi/urheilu/leirit/esikuvaleirit` — "Kaapo Kososen temppuleiri lapsille ja nuorille 20.-22.11.2026" *[updated 2026-11-17]*
 
 ### `https://www.kolmekampusta.fi/fi/tapahtumat/syysfiilis-pajulahdessa-2`
 - **Reason:** HTTP 403
@@ -397,10 +392,9 @@
 
 ### `https://kauppa.kolmekampusta.fi/tuote/seikkailupuistolippu/`
 - **Reason:** HTTP 404
-- **Linked from 5 page(s):**
-  - `https://www.kolmekampusta.fi/fi/vapaa-aika/aktiviteetit/seikkailupuisto` — "Osta liput Seikkailupuistoon" *[updated 2026-11-08]*
-  - `https://www.kolmekampusta.fi/fi/vapaa-aika/aktiviteetit/seikkailupuisto` — "Osta liput verkkokaupasta" *[updated 2026-11-08]*
-  - `https://www.kolmekampusta.fi/fi/vapaa-aika/aktiviteetit/seikkailupuisto` — "Osta verkkokaupasta" *[updated 2026-11-08]*
+- **Linked from 4 page(s):**
+  - `https://www.kolmekampusta.fi/fi/vapaa-aika/aktiviteetit/seikkailupuisto` — "Osta liput verkkokaupasta" *[updated 2026-11-25]*
+  - `https://www.kolmekampusta.fi/fi/vapaa-aika/aktiviteetit/seikkailupuisto` — "Osta verkkokaupasta" *[updated 2026-11-25]*
   - `https://www.kolmekampusta.fi/en/leisure/activities/adventure-park` — "Buy tickets to the Adventure Park" *[updated 2026-10-15]*
   - `https://www.kolmekampusta.fi/en/leisure/activities/adventure-park` — "Buy from the online store" *[updated 2026-10-15]*
 
