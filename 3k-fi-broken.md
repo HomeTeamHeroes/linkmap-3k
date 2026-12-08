@@ -1,11 +1,11 @@
 # Broken Links Report
 
 - **Site:** https://www.kolmekampusta.fi/fi
-- **Crawled:** 2026-12-07T18:25:20
-- **Pages crawled:** 988
-- **External targets checked:** 273
+- **Crawled:** 2026-12-08T21:14:16
+- **Pages crawled:** 991
+- **External targets checked:** 276
 - **Total broken:** 17 (10 internal, 7 external)
-- **❓ External links could not be verified:** 3 (likely bot-detection / WAF — manual verification recommended)
+- **❓ External links could not be verified:** 5 (likely bot-detection / WAF — manual verification recommended)
 - **⚠️ Pages without URL alias:** 1 (Drupal /node/N served directly, no Pathauto alias)
 
 ## Internal broken pages
@@ -103,13 +103,43 @@
 
 ## ❓ External links — could not be verified
 
-These 3 external link(s) returned a response that could not be confidently classified as broken or working. Common causes:
+These 5 external link(s) returned a response that could not be confidently classified as broken or working. Common causes:
 
 - **HTTP 403/415/429** — site's WAF or bot-detection flagged the request (Cloudflare often blocks datacenter IPs even with browser User-Agents)
 - **HTTP 5xx** — temporary server issue, may resolve on next scan
 - **Timeout / connection reset** — slow response, may be intermittent
 
 **These links are very likely fine** when visited from a normal browser. Verify manually by opening them — if they work, no action needed. If they're actually broken, move them to your real broken-links triage.
+
+### `https://urheiluopisto3k.inschool.fi/browsecourses`
+- **Reason:** HTTP 503
+- **Linked from 27 page(s):**
+  - `https://www.kolmekampusta.fi/fi/koulutus/hakijalle` — "Hae opiskelemaan" *[updated 2026-09-08]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/oppisopimuskoulutus-jatkuva-haku` — "Hae nyt" *[updated 2026-11-08]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/valmennuksen-erikoisammattitutkinto` — "HAE TÄSTÄ" *[updated 2026-10-15]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/valmennuksen-erikoisammattitutkinto` — "Hae tästä" *[updated 2026-10-15]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-valmennuksen-osaamisala` — "HAE TÄSTÄ" *[updated 2026-12-07]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-valmennuksen-osaamisala` — "Hae nyt" *[updated 2026-12-07]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-valmennuksen-osaamisala` — "Hae koulutuksiin" *[updated 2026-12-07]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-liikunnan-osaamisala` — "Hae koulutukseen" *[updated 2026-12-05]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-liikunnan-osaamisala` — "hakulomakkeella" *[updated 2026-12-05]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-liikunnan-osaamisala` — "HAE TÄHÄN OSAAN" *[updated 2026-12-05]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-liikunnan-osaamisala` — "HAE TÄHÄN OSAAN" *[updated 2026-12-05]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-liikunnan-osaamisala` — "Hae koulutukseen" *[updated 2026-12-05]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-liikunnan-osaamisala` — "hakulomakkeella" *[updated 2026-12-05]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnan-ja-valmennuksen-ammattitutkinto-liikunnan-osaamisala` — "HAE TÄSTÄ" *[updated 2026-12-05]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikuntapaikka-alan-ammattitutkinto` — "HAE TÄSTÄ" *[updated 2026-09-04]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikuntapaikka-alan-ammattitutkinto` — "Hae koulutukseen" *[updated 2026-09-04]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnanohjauksen-perustutkinto-huippu-urheilijoille` — "HAE TÄSTÄ" *[updated 2026-11-20]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnanohjauksen-perustutkinto-huippu-urheilijoille` — "Hae koulutukseen" *[updated 2026-11-20]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnanohjauksen-perustutkinto` — "HAE TÄSTÄ" *[updated 2026-10-29]*
+  - `https://www.kolmekampusta.fi/fi/koulutus/liikunnanohjauksen-perustutkinto-oppisopimuksella` — "Hae opiskelemaan" *[updated 2026-08-26]*
+  - …and 7 more
+
+### `https://urheiluopisto3k.inschool.fi/`
+- **Reason:** HTTP 503
+- **Linked from 1 page(s):**
+  - `https://www.kolmekampusta.fi/fi/koulutus/opiskelijalle` — "WILMA" *[updated 2026-08-26]*
 
 ### `https://okm.fi/vapaa-sivistystyo`
 - **Reason:** HTTP 403
